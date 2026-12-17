@@ -1,0 +1,27 @@
+{
+  "name": "ミマモリトウバン｜登下校の見守り当番表",
+  "short_name": "ミマモリトウバン",
+  "description": "地点：名前（例：〇〇交差点）・朝／夕・時刻（7:30〜8:00）・必要人数・気をつけること。当番の人：名前・地区・近い地点（優先）・入れる曜日・朝／夕・月の上限回数・メモ（先生・PTA・地域の方など）。月：年・月をえらぶと、平日だけの日付が",
+  "id": "/mimamori-touban/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#ca8a04",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
